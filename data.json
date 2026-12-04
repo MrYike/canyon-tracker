@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-03 11:12",
+  "updated": "2026-12-04 07:45",
   "data": {
     "Empress": {
-      "2026-12-03": {
-        "sold": [
-          {
-            "time": "2026-12-03T09:00:00",
-            "company": "Keltus Pty Ltd"
-          },
-          {
-            "time": "2026-12-03T09:30:00",
-            "company": "Keltus Pty Ltd"
-          },
-          {
-            "time": "2026-12-03T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-03T13:00:00",
-            "company": "High n Wild Pty Ltd"
-          }
-        ]
-      },
       "2026-12-04": {
         "sold": [
           {
@@ -228,12 +208,17 @@
             "company": "High n Wild Pty Ltd"
           }
         ]
+      },
+      "2026-12-17": {
+        "sold": [
+          {
+            "time": "2026-12-17T12:30:00",
+            "company": "Roam Adventures and Training"
+          }
+        ]
       }
     },
     "Grand Canyon": {
-      "2026-12-03": {
-        "sold": []
-      },
       "2026-12-04": {
         "sold": []
       },
@@ -292,17 +277,12 @@
       },
       "2026-12-16": {
         "sold": []
+      },
+      "2026-12-17": {
+        "sold": []
       }
     },
     "Narrow Neck": {
-      "2026-12-03": {
-        "sold": [
-          {
-            "time": "2026-12-03T09:00:00",
-            "company": "High n Wild Pty Ltd"
-          }
-        ]
-      },
       "2026-12-04": {
         "sold": [
           {
@@ -408,6 +388,9 @@
             "company": "High n Wild Pty Ltd"
           }
         ]
+      },
+      "2026-12-17": {
+        "sold": []
       }
     }
   }
