@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 17:01",
+  "updated": "2026-12-05 23:05",
   "data": {
     "Empress": {
       "2026-12-05": {
@@ -18,6 +18,10 @@
           {
             "time": "2026-12-06T12:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-06T13:00:00",
+            "company": "High n Wild Pty Ltd"
           },
           {
             "time": "2026-12-06T14:30:00",
@@ -257,6 +261,10 @@
           {
             "time": "2026-12-06T08:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-06T09:00:00",
+            "company": "High n Wild Pty Ltd"
           }
         ]
       },
