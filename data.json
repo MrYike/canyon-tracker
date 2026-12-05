@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-04 23:47",
+  "updated": "2026-12-05 07:06",
   "data": {
     "Empress": {
-      "2026-12-04": {
-        "sold": []
-      },
       "2026-12-05": {
         "sold": [
           {
@@ -199,12 +196,25 @@
             "company": "Roam Adventures and Training"
           }
         ]
+      },
+      "2026-12-18": {
+        "sold": [
+          {
+            "time": "2026-12-18T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-18T12:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-18T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       }
     },
     "Grand Canyon": {
-      "2026-12-04": {
-        "sold": []
-      },
       "2026-12-05": {
         "sold": [
           {
@@ -263,12 +273,12 @@
       },
       "2026-12-17": {
         "sold": []
+      },
+      "2026-12-18": {
+        "sold": []
       }
     },
     "Narrow Neck": {
-      "2026-12-04": {
-        "sold": []
-      },
       "2026-12-05": {
         "sold": [
           {
@@ -321,6 +331,10 @@
           {
             "time": "2026-12-11T08:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-11T09:30:00",
+            "company": "Cliff Line Adventures Pty Ltd"
           }
         ]
       },
@@ -365,6 +379,14 @@
       },
       "2026-12-17": {
         "sold": []
+      },
+      "2026-12-18": {
+        "sold": [
+          {
+            "time": "2026-12-18T08:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       }
     }
   }
