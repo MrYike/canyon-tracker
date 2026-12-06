@@ -1,33 +1,17 @@
 {
-  "updated": "2026-12-06 03:58",
+  "updated": "2026-12-06 13:10",
   "data": {
     "Empress": {
       "2026-12-06": {
+        "sold": []
+      },
+      "2026-12-07": {
         "sold": [
           {
-            "time": "2026-12-06T10:00:00",
-            "company": "World Expeditions Travel Group"
-          },
-          {
-            "time": "2026-12-06T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-06T12:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-06T13:00:00",
-            "company": "High n Wild Pty Ltd"
-          },
-          {
-            "time": "2026-12-06T14:30:00",
+            "time": "2026-12-07T10:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
-      },
-      "2026-12-07": {
-        "sold": []
       },
       "2026-12-08": {
         "sold": [
@@ -208,12 +192,7 @@
     },
     "Grand Canyon": {
       "2026-12-06": {
-        "sold": [
-          {
-            "time": "2026-12-06T11:30:00",
-            "company": "World Expeditions Travel Group"
-          }
-        ]
+        "sold": []
       },
       "2026-12-07": {
         "sold": []
@@ -267,16 +246,7 @@
     },
     "Narrow Neck": {
       "2026-12-06": {
-        "sold": [
-          {
-            "time": "2026-12-06T08:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-06T09:00:00",
-            "company": "High n Wild Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2026-12-07": {
         "sold": [
