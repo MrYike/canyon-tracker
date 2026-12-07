@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-07 03:16",
+  "updated": "2026-12-07 15:01",
   "data": {
     "Empress": {
       "2026-12-07": {
-        "sold": [
-          {
-            "time": "2026-12-07T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-07T12:30:00",
-            "company": "Australian School of Mountaineering"
-          }
-        ]
+        "sold": []
       },
       "2026-12-08": {
         "sold": [
@@ -31,6 +22,10 @@
           {
             "time": "2026-12-08T11:30:00",
             "company": "Unknown"
+          },
+          {
+            "time": "2026-12-08T12:30:00",
+            "company": "Cliff Line Adventures Pty Ltd"
           },
           {
             "time": "2026-12-08T13:00:00",
@@ -53,6 +48,10 @@
       "2026-12-09": {
         "sold": [
           {
+            "time": "2026-12-09T12:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
             "time": "2026-12-09T13:00:00",
             "company": "High n Wild Pty Ltd"
           }
@@ -69,12 +68,20 @@
       "2026-12-11": {
         "sold": [
           {
+            "time": "2026-12-11T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
             "time": "2026-12-11T12:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           },
           {
             "time": "2026-12-11T13:00:00",
             "company": "Cliff Line Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-11T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
       },
@@ -129,6 +136,10 @@
             "company": "World Expeditions Travel Group"
           },
           {
+            "time": "2026-12-14T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
             "time": "2026-12-14T13:00:00",
             "company": "Australian School of Mountaineering"
           },
@@ -148,6 +159,10 @@
       },
       "2026-12-16": {
         "sold": [
+          {
+            "time": "2026-12-16T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
           {
             "time": "2026-12-16T13:00:00",
             "company": "High n Wild Pty Ltd"
@@ -267,23 +282,26 @@
     },
     "Narrow Neck": {
       "2026-12-07": {
-        "sold": [
-          {
-            "time": "2026-12-07T08:30:00",
-            "company": "Australian School of Mountaineering"
-          }
-        ]
+        "sold": []
       },
       "2026-12-08": {
         "sold": [
           {
             "time": "2026-12-08T09:00:00",
             "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2026-12-08T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
       },
       "2026-12-09": {
         "sold": [
+          {
+            "time": "2026-12-09T08:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
           {
             "time": "2026-12-09T09:00:00",
             "company": "High n Wild Pty Ltd"
