@@ -1,15 +1,16 @@
 {
-  "updated": "2026-12-06 21:47",
+  "updated": "2026-12-07 03:16",
   "data": {
     "Empress": {
-      "2026-12-06": {
-        "sold": []
-      },
       "2026-12-07": {
         "sold": [
           {
             "time": "2026-12-07T10:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-07T12:30:00",
+            "company": "Australian School of Mountaineering"
           }
         ]
       },
@@ -42,6 +43,10 @@
           {
             "time": "2026-12-08T14:00:00",
             "company": "World Expeditions Travel Group"
+          },
+          {
+            "time": "2026-12-08T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
       },
@@ -188,12 +193,25 @@
             "company": "World Expeditions Travel Group"
           }
         ]
+      },
+      "2026-12-20": {
+        "sold": [
+          {
+            "time": "2026-12-20T11:30:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2026-12-20T13:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2026-12-20T13:30:00",
+            "company": "World Expeditions Travel Group"
+          }
+        ]
       }
     },
     "Grand Canyon": {
-      "2026-12-06": {
-        "sold": []
-      },
       "2026-12-07": {
         "sold": []
       },
@@ -242,12 +260,12 @@
       },
       "2026-12-19": {
         "sold": []
+      },
+      "2026-12-20": {
+        "sold": []
       }
     },
     "Narrow Neck": {
-      "2026-12-06": {
-        "sold": []
-      },
       "2026-12-07": {
         "sold": [
           {
@@ -350,6 +368,18 @@
           },
           {
             "time": "2026-12-19T09:00:00",
+            "company": "High n Wild Pty Ltd"
+          }
+        ]
+      },
+      "2026-12-20": {
+        "sold": [
+          {
+            "time": "2026-12-20T08:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2026-12-20T09:00:00",
             "company": "High n Wild Pty Ltd"
           }
         ]
