@@ -1,26 +1,9 @@
 {
-  "updated": "2026-12-12 07:37",
+  "updated": "2026-12-12 23:58",
   "data": {
     "Empress": {
       "2026-12-12": {
-        "sold": [
-          {
-            "time": "2026-12-12T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-12T12:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-12T13:00:00",
-            "company": "High n Wild Pty Ltd"
-          },
-          {
-            "time": "2026-12-12T14:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2026-12-13": {
         "sold": [
@@ -358,16 +341,7 @@
     },
     "Narrow Neck": {
       "2026-12-12": {
-        "sold": [
-          {
-            "time": "2026-12-12T08:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-12T09:00:00",
-            "company": "High n Wild Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2026-12-13": {
         "sold": [
