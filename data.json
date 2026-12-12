@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-11 14:36",
+  "updated": "2026-12-12 07:37",
   "data": {
     "Empress": {
-      "2026-12-11": {
-        "sold": []
-      },
       "2026-12-12": {
         "sold": [
           {
@@ -32,8 +29,16 @@
             "company": "Sydney Canyon Adventures Pty Ltd"
           },
           {
+            "time": "2026-12-13T11:30:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
             "time": "2026-12-13T12:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-13T13:00:00",
+            "company": "High n Wild Pty Ltd"
           },
           {
             "time": "2026-12-13T13:30:00",
@@ -47,6 +52,10 @@
       },
       "2026-12-14": {
         "sold": [
+          {
+            "time": "2026-12-14T09:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
           {
             "time": "2026-12-14T10:00:00",
             "company": "World Expeditions Travel Group"
@@ -288,12 +297,12 @@
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
+      },
+      "2026-12-25": {
+        "sold": []
       }
     },
     "Grand Canyon": {
-      "2026-12-11": {
-        "sold": []
-      },
       "2026-12-12": {
         "sold": []
       },
@@ -342,12 +351,12 @@
             "company": "World Expeditions Travel Group"
           }
         ]
+      },
+      "2026-12-25": {
+        "sold": []
       }
     },
     "Narrow Neck": {
-      "2026-12-11": {
-        "sold": []
-      },
       "2026-12-12": {
         "sold": [
           {
@@ -363,8 +372,16 @@
       "2026-12-13": {
         "sold": [
           {
+            "time": "2026-12-13T08:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
             "time": "2026-12-13T08:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-13T09:00:00",
+            "company": "High n Wild Pty Ltd"
           }
         ]
       },
@@ -481,6 +498,9 @@
             "company": "High n Wild Pty Ltd"
           }
         ]
+      },
+      "2026-12-25": {
+        "sold": []
       }
     }
   }
