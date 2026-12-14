@@ -1,34 +1,9 @@
 {
-  "updated": "2026-12-14 04:22",
+  "updated": "2026-12-14 22:15",
   "data": {
     "Empress": {
       "2026-12-14": {
-        "sold": [
-          {
-            "time": "2026-12-14T09:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-14T10:00:00",
-            "company": "World Expeditions Travel Group"
-          },
-          {
-            "time": "2026-12-14T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-14T12:30:00",
-            "company": "World Expeditions Travel Group"
-          },
-          {
-            "time": "2026-12-14T13:00:00",
-            "company": "Australian School of Mountaineering"
-          },
-          {
-            "time": "2026-12-14T13:30:00",
-            "company": "Australian School of Mountaineering"
-          }
-        ]
+        "sold": []
       },
       "2026-12-15": {
         "sold": [
@@ -43,6 +18,10 @@
           {
             "time": "2026-12-15T13:30:00",
             "company": "5 Star Training and Consulting Pty Ltd"
+          },
+          {
+            "time": "2026-12-15T14:00:00",
+            "company": "Australian School of Mountaineering"
           },
           {
             "time": "2026-12-15T14:30:00",
@@ -327,6 +306,10 @@
           {
             "time": "2026-12-15T12:30:00",
             "company": "World Expeditions Travel Group"
+          },
+          {
+            "time": "2026-12-15T13:00:00",
+            "company": "5 Star Training and Consulting Pty Ltd"
           }
         ]
       },
@@ -384,12 +367,7 @@
     },
     "Narrow Neck": {
       "2026-12-14": {
-        "sold": [
-          {
-            "time": "2026-12-14T09:30:00",
-            "company": "World Expeditions Travel Group"
-          }
-        ]
+        "sold": []
       },
       "2026-12-15": {
         "sold": [
