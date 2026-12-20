@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-19 22:03",
+  "updated": "2026-12-20 00:50",
   "data": {
     "Empress": {
-      "2026-12-19": {
-        "sold": []
-      },
       "2026-12-20": {
         "sold": [
           {
@@ -326,12 +323,41 @@
       },
       "2027-01-01": {
         "sold": []
+      },
+      "2027-01-02": {
+        "sold": [
+          {
+            "time": "2027-01-02T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T11:00:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T11:30:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T12:30:00",
+            "company": "MyAdventure Group"
+          },
+          {
+            "time": "2027-01-02T13:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T13:30:00",
+            "company": "World Expeditions Travel Group"
+          },
+          {
+            "time": "2027-01-02T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       }
     },
     "Grand Canyon": {
-      "2026-12-19": {
-        "sold": []
-      },
       "2026-12-20": {
         "sold": []
       },
@@ -385,12 +411,17 @@
       },
       "2027-01-01": {
         "sold": []
+      },
+      "2027-01-02": {
+        "sold": [
+          {
+            "time": "2027-01-02T12:00:00",
+            "company": "MyAdventure Group"
+          }
+        ]
       }
     },
     "Narrow Neck": {
-      "2026-12-19": {
-        "sold": []
-      },
       "2026-12-20": {
         "sold": [
           {
@@ -543,6 +574,18 @@
       },
       "2027-01-01": {
         "sold": []
+      },
+      "2027-01-02": {
+        "sold": [
+          {
+            "time": "2027-01-02T08:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T09:00:00",
+            "company": "High n Wild Pty Ltd"
+          }
+        ]
       }
     }
   }
