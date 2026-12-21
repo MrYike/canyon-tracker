@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-20 21:25",
+  "updated": "2026-12-21 01:06",
   "data": {
     "Empress": {
-      "2026-12-20": {
-        "sold": []
-      },
       "2026-12-21": {
         "sold": [
           {
@@ -334,12 +331,37 @@
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
+      },
+      "2027-01-03": {
+        "sold": [
+          {
+            "time": "2027-01-03T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-03T12:30:00",
+            "company": "MyAdventure Group"
+          },
+          {
+            "time": "2027-01-03T13:00:00",
+            "company": "High n Wild Pty Ltd"
+          },
+          {
+            "time": "2027-01-03T13:30:00",
+            "company": "World Expeditions Travel Group"
+          },
+          {
+            "time": "2027-01-03T14:00:00",
+            "company": "MyAdventure Group"
+          },
+          {
+            "time": "2027-01-03T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       }
     },
     "Grand Canyon": {
-      "2026-12-20": {
-        "sold": []
-      },
       "2026-12-21": {
         "sold": []
       },
@@ -398,12 +420,12 @@
             "company": "MyAdventure Group"
           }
         ]
+      },
+      "2027-01-03": {
+        "sold": []
       }
     },
     "Narrow Neck": {
-      "2026-12-20": {
-        "sold": []
-      },
       "2026-12-21": {
         "sold": [
           {
@@ -433,6 +455,10 @@
           {
             "time": "2026-12-22T10:30:00",
             "company": "MyAdventure Group"
+          },
+          {
+            "time": "2026-12-22T13:30:00",
+            "company": "World Expeditions Travel Group"
           }
         ]
       },
@@ -549,6 +575,14 @@
           },
           {
             "time": "2027-01-02T09:00:00",
+            "company": "High n Wild Pty Ltd"
+          }
+        ]
+      },
+      "2027-01-03": {
+        "sold": [
+          {
+            "time": "2027-01-03T09:00:00",
             "company": "High n Wild Pty Ltd"
           }
         ]
