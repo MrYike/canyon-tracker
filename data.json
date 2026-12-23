@@ -1,38 +1,9 @@
 {
-  "updated": "2026-12-23 09:49",
+  "updated": "2026-12-23 17:12",
   "data": {
     "Empress": {
       "2026-12-23": {
-        "sold": [
-          {
-            "time": "2026-12-23T09:30:00",
-            "company": "Roam Adventures and Training"
-          },
-          {
-            "time": "2026-12-23T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-23T11:30:00",
-            "company": "High n Wild Pty Ltd"
-          },
-          {
-            "time": "2026-12-23T12:30:00",
-            "company": "MyAdventure Group"
-          },
-          {
-            "time": "2026-12-23T13:00:00",
-            "company": "MyAdventure Group"
-          },
-          {
-            "time": "2026-12-23T13:30:00",
-            "company": "World Expeditions Travel Group"
-          },
-          {
-            "time": "2026-12-23T14:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2026-12-24": {
         "sold": [
@@ -363,12 +334,7 @@
     },
     "Grand Canyon": {
       "2026-12-23": {
-        "sold": [
-          {
-            "time": "2026-12-23T10:00:00",
-            "company": "World Expeditions Travel Group"
-          }
-        ]
+        "sold": []
       },
       "2026-12-24": {
         "sold": [
@@ -427,16 +393,7 @@
     },
     "Narrow Neck": {
       "2026-12-23": {
-        "sold": [
-          {
-            "time": "2026-12-23T08:00:00",
-            "company": "High n Wild Pty Ltd"
-          },
-          {
-            "time": "2026-12-23T09:30:00",
-            "company": "MyAdventure Group"
-          }
-        ]
+        "sold": []
       },
       "2026-12-24": {
         "sold": [
