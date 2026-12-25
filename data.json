@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 19:45",
+  "updated": "2026-12-25 23:53",
   "data": {
     "Empress": {
       "2026-12-25": {
@@ -88,6 +88,10 @@
             "company": "World Expeditions Travel Group"
           },
           {
+            "time": "2026-12-29T09:30:00",
+            "company": "Roam Adventures and Training"
+          },
+          {
             "time": "2026-12-29T10:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           },
@@ -118,6 +122,10 @@
           {
             "time": "2026-12-29T14:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2026-12-29T15:00:00",
+            "company": "Roam Adventures and Training"
           }
         ]
       },
