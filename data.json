@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-26 12:49",
+  "updated": "2026-12-26 18:03",
   "data": {
     "Empress": {
       "2026-12-26": {
-        "sold": [
-          {
-            "time": "2026-12-26T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          },
-          {
-            "time": "2026-12-26T14:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2026-12-27": {
         "sold": [
