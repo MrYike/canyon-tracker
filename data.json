@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 00:22",
+  "updated": "2026-12-30 07:50",
   "data": {
     "Empress": {
       "2026-12-30": {
@@ -150,6 +150,10 @@
           },
           {
             "time": "2027-01-03T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-03T15:00:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
