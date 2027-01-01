@@ -1,14 +1,9 @@
 {
-  "updated": "2027-01-01 08:04",
+  "updated": "2027-01-01 16:38",
   "data": {
     "Empress": {
       "2027-01-01": {
-        "sold": [
-          {
-            "time": "2027-01-01T10:30:00",
-            "company": "Sydney Canyon Adventures Pty Ltd"
-          }
-        ]
+        "sold": []
       },
       "2027-01-02": {
         "sold": [
@@ -46,6 +41,10 @@
           },
           {
             "time": "2027-01-02T14:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-02T15:00:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
         ]
@@ -255,7 +254,16 @@
         ]
       },
       "2027-01-11": {
-        "sold": []
+        "sold": [
+          {
+            "time": "2027-01-11T10:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-11T12:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       },
       "2027-01-12": {
         "sold": [
@@ -465,7 +473,12 @@
         ]
       },
       "2027-01-11": {
-        "sold": []
+        "sold": [
+          {
+            "time": "2027-01-11T08:30:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          }
+        ]
       },
       "2027-01-12": {
         "sold": [
