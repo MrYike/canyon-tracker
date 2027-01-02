@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 03:18",
+  "updated": "2027-01-02 11:19",
   "data": {
     "Empress": {
       "2027-01-02": {
@@ -157,6 +157,10 @@
             "company": "World Expeditions Travel Group"
           },
           {
+            "time": "2027-01-06T14:00:00",
+            "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
             "time": "2027-01-06T14:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
           }
@@ -299,6 +303,10 @@
           {
             "time": "2027-01-14T10:30:00",
             "company": "Sydney Canyon Adventures Pty Ltd"
+          },
+          {
+            "time": "2027-01-14T13:00:00",
+            "company": "High n Wild Pty Ltd"
           },
           {
             "time": "2027-01-14T14:30:00",
@@ -502,7 +510,12 @@
         "sold": []
       },
       "2027-01-14": {
-        "sold": []
+        "sold": [
+          {
+            "time": "2027-01-14T09:00:00",
+            "company": "High n Wild Pty Ltd"
+          }
+        ]
       },
       "2027-01-15": {
         "sold": [
